@@ -1,0 +1,28 @@
+nav{
+    background-color: rgb(0, 255, 170);
+    color: white;
+    height: 100px;
+}
+body{
+    background-color: #97ffdc;
+}
+
+main{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+
+form{
+    background-color: aliceblue;
+    padding: 20px;
+    width: 400px;
+    border-radius: 20px;
+}
+
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
